@@ -9,5 +9,8 @@
 - 設定→アプリ情報に出典・加工内容・条件を表示。AI連携は明示操作のみ。通常版とは別の端末保存領域。試用版へ通常版の個人記録を復元しない。
 - LICENSE はコードのMIT。データ条件は DATA_LICENSES.md。PMTilesは別途BSD-3-Clause。
 
-## Pagesへの配置（確認後のみ）
-このフォルダの明示されたファイルだけを、履歴のない新規リポジトリに配置する。既存非公開リポジトリ／既存ブランチ／旧Git履歴の公開は禁止。README.md、DATA_LICENSES.md、LICENSE、PMTiles-LICENSE.txt、catalog.json、index.html、.nojekyll が対象。新規リポジトリの main / root を GitHub Pages の公開元として設定する（ユーザー承認後）。Pages上で起動して検証し、正式なURLを問い合わせに記載する。この候補は公開設定変更前の版です。
+## 公開・配布
+- [試用版を開く](https://tohru-murakami.github.io/MichiMeguri/)
+- [公開リポジトリ](https://github.com/tohru-murakami/MichiMeguri)
+- 単体HTMLの利用前にデータの利用条件と注意事項を確認してください。
+- これは評価用の版です。実用版の公開時も同じURLを使用する予定です。
